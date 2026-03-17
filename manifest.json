@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "SOP Suggestion Helper",
+  "version": "1.0",
+  "description": "Real-time SOP suggestions for ops team based on summary and description fields",
+  "permissions": [
+    "activeTab",
+    "storage"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "*://zinnia.atlassian.net/servicedesk/*",
+        "*://zinnia.atlassian.net/jira/servicedesk/*"
+      ],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_end"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}

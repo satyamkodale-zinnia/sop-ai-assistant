@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SOP Helper</title>
+  <style>
+    /* Zinnia Design System - SOP Helper Popup */
+    :root {
+      --zinnia-orange: #F46C00;
+      --zinnia-orange-hover: #E66700;
+      --zinnia-orange-dark: #CC5C00;
+      --zinnia-orange-end: #FB471F;
+      --zinnia-yellow: #FFC600;
+      --zinnia-gradient: linear-gradient(135deg, #F46C00, #FB471F);
+      --zinnia-primary: #1E1E1E;
+      --zinnia-text: #1E1E1E;
+      --zinnia-text-secondary: #63666A;
+      --zinnia-success: #059669;
+      --zinnia-border: #E5E7EB;
+      --zinnia-bg: #F8F8F8;
+      --zinnia-card-bg: #FFFFFF;
+      --radius-sm: 8px;
+      --radius-md: 12px;
+      --radius-pill: 9999px;
+    }
+
+    body {
+      width: 350px;
+      min-height: 200px;
+      margin: 0;
+      padding: 20px;
+      font-family: 'Urbanist', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: var(--zinnia-gradient);
+      color: white;
+    }
+    
+    h1 {
+      margin: 0 0 15px 0;
+      font-size: 20px;
+      font-weight: 600;
+    }
+    
+    .status {
+      background: rgba(255,255,255,0.2);
+      padding: 12px;
+      border-radius: var(--radius-sm);
+      margin-bottom: 15px;
+    }
+    
+    .status-indicator {
+      display: inline-block;
+      width: 10px;
+      height: 10px;
+      background: var(--zinnia-success);
+      border-radius: 50%;
+      margin-right: 8px;
+      animation: pulse 2s infinite;
+    }
+    
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.5; }
+    }
+    
+    .info {
+      background: rgba(255,255,255,0.15);
+      padding: 12px;
+      border-radius: var(--radius-sm);
+      font-size: 13px;
+      line-height: 1.6;
+    }
+    
+    .info strong {
+      display: block;
+      margin-bottom: 8px;
+      font-size: 14px;
+    }
+    
+    ul {
+      margin: 8px 0;
+      padding-left: 20px;
+    }
+    
+    li {
+      margin-bottom: 5px;
+    }
+    
+    .footer {
+      margin-top: 15px;
+      text-align: center;
+      font-size: 11px;
+      opacity: 0.8;
+    }
+  </style>
+</head>
+<body>
+  <h1>📝 SOP Suggestion Helper</h1>
+  
+  <div class="status">
+    <span class="status-indicator"></span>
+    <strong>Extension Active</strong>
+    <div style="font-size: 12px; margin-top: 5px;">
+      Monitoring input fields in real-time
+    </div>
+  </div>
+  
+  <div class="info">
+    <strong>How it works:</strong>
+    <ul>
+      <li>Start typing in any input field</li>
+      <li>Text is captured in real-time</li>
+      <li>No need to press Enter</li>
+      <li>Look for the floating box in top-right corner</li>
+    </ul>
+  </div>
+  
+  <div class="info" style="margin-top: 10px;">
+    <strong>Next Steps:</strong>
+    <div>Configure field selectors for your internal portal and connect to SOP database</div>
+  </div>
+  
+  <div class="footer">
+    Version 1.0 - MVP for Testing
+  </div>
+  
+  <script src="popup.js"></script>
+</body>
+</html>
