@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+build/
+dist/
+pip-wheel-metadata/
+
+# Virtualenv / local tooling
+backend/venv/
+backend/.venv/
+
+# Logs and runtime files
+*.log
+.coverage
+htmlcov/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Chrome extension / packaging artifacts
+*.crx
+*.pem
+
